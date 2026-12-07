@@ -17,7 +17,9 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
+.env
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -25,6 +27,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editor / IDE workspace files
+*.code-workspace
 
 # pnpm store (local cache) - do not track
 .pnpm-store/
